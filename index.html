@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUTOLAA — Editorial Onlayn Kitob Do'koni</title>
+  <link id="site-favicon" rel="icon" type="image/png" href="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="no-scroll">
+
+  <div id="preloader" class="preloader">
+    <div class="loader-curtain loader-curtain-top"></div>
+    <div class="loader-curtain loader-curtain-bottom"></div>
+    <div class="loader-content">
+      <div class="loader-crest">
+        <svg class="loader-orbit" viewBox="0 0 140 140" fill="none">
+          <circle cx="70" cy="70" r="64" stroke="rgba(212,163,115,0.2)" stroke-width="1.5"/>
+          <path d="M70 6 A64 64 0 0 1 134 70" stroke="#D4A373" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <i class="ri-book-open-line loader-icon"></i>
+      </div>
+      <span class="loader-eyebrow">EDITORIAL KUTUBXONA</span>
+      <h1 class="loader-brand">MUTOLAA</h1>
+      <p id="loader-status" class="loader-status">24 ta original nashr tayyorlanmoqda...</p>
+      <div class="loader-track">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+      <div class="loader-meta">
+        <span>JAHON KLASSIKASI</span>
+        <span id="loader-percent" class="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <header id="header" class="header">
+    <div class="scroll-progress-track">
+      <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+    </div>
+
+    <div class="container nav-wrapper">
+      <a href="#hero" class="brand">
+        <i class="ri-book-open-line brand-icon-mark"></i>
+        <span class="brand-text">MUTOLAA</span>
+      </a>
+
+      <nav id="nav-menu" class="nav-menu">
+        <a href="#hero" class="nav-link active">Asosiy</a>
+
+        <div class="nav-item has-dropdown">
+          <a href="#catalog" class="nav-link dropdown-trigger">
+            <span>Katalog</span>
+            <i class="ri-arrow-down-s-line chevron"></i>
+          </a>
+          <div class="dropdown-menu">
+            <button class="dropdown-link" type="button" data-filter-cat="all">
+              <i class="ri-apps-2-line"></i>
+              <span>Barcha kitoblar (24)</span>
+            </button>
+            <button class="dropdown-link" type="button" data-filter-cat="Psixologiya">
+              <i class="ri-mental-health-line"></i>
+              <span>Psixologiya</span>
+            </button>
+            <button class="dropdown-link" type="button" data-filter-cat="Biznes">
+              <i class="ri-briefcase-4-line"></i>
+              <span>Biznes va Moliya</span>
+            </button>
+            <button class="dropdown-link" type="button" data-filter-cat="Badiiy">
+              <i class="ri-quill-pen-line"></i>
+              <span>Badiiy adabiyot</span>
+            </button>
+            <button class="dropdown-link" type="button" data-filter-cat="Texnologiya">
+              <i class="ri-code-s-slash-line"></i>
+              <span>IT va Texnologiya</span>
+            </button>
+            <button class="dropdown-link" type="button" data-filter-cat="Falsafa">
+              <i class="ri-compass-3-line"></i>
+              <span>Falsafa</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="nav-item has-dropdown">
+          <a href="#catalog" class="nav-link dropdown-trigger">
+            <span>Saralangan</span>
+            <i class="ri-arrow-down-s-line chevron"></i>
+          </a>
+          <div class="dropdown-menu">
+            <button class="dropdown-link" type="button" data-sort-mode="rating">
+              <i class="ri-star-smile-line"></i>
+              <span>Eng yuqori reyting</span>
+            </button>
+            <button class="dropdown-link" type="button" data-sort-mode="price-asc">
+              <i class="ri-arrow-up-circle-line"></i>
+              <span>Hamyonbop narxlar</span>
+            </button>
+            <button class="dropdown-link" type="button" data-sort-mode="price-desc">
+              <i class="ri-vip-crown-line"></i>
+              <span>Premium nashrlar</span>
+            </button>
+            <a href="#bundles" class="dropdown-link">
+              <i class="ri-gift-2-line"></i>
+              <span>Chegirmali to'plamlar</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="#authors" class="nav-link">Mualliflar</a>
+        <a href="#bundles" class="nav-link">Aksiyalar</a>
+        <a href="#features" class="nav-link">Afzalliklar</a>
+        <a href="#reviews" class="nav-link">Fikrlar</a>
+
+        <div class="nav-item has-dropdown">
+          <a href="#contact" class="nav-link dropdown-trigger">
+            <span>Aloqa</span>
+            <i class="ri-arrow-down-s-line chevron"></i>
+          </a>
+          <div class="dropdown-menu dropdown-right">
+            <a href="#contact" class="dropdown-link">
+              <i class="ri-mail-send-line"></i>
+              <span>Yopiq klubga obuna</span>
+            </a>
+            <a href="#features" class="dropdown-link">
+              <i class="ri-truck-line"></i>
+              <span>Yetkazib berish shartlari</span>
+            </a>
+            <a href="#footer" class="dropdown-link">
+              <i class="ri-map-pin-2-line"></i>
+              <span>Do'kon manzili</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Rejimni almashtirish">
+          <i id="theme-icon" class="ri-sun-line"></i>
+        </button>
+
+        <button id="wishlist-open-btn" class="icon-btn" type="button" aria-label="Sevimlilar">
+          <i class="ri-heart-3-line"></i>
+          <span id="wishlist-count" class="badge">0</span>
+        </button>
+
+        <button id="cart-open-btn" class="cart-pill-btn" type="button" aria-label="Savatcha">
+          <i class="ri-shopping-bag-3-line"></i>
+          <span>Savat (<strong id="cart-count">0</strong>)</span>
+        </button>
+
+        <button id="menu-toggle" class="icon-btn mobile-only" type="button" aria-label="Menyu">
+          <i id="menu-icon" class="ri-menu-3-line"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div id="hero-glow" class="hero-glow"></div>
+
+      <div class="container hero-stage">
+        <div id="hero-giant-wrap" class="hero-giant-wrap">
+          <h1 class="hero-giant-word">MUTOLAA</h1>
+        </div>
+
+        <div id="hero-book-layer" class="hero-book-layer">
+          <div class="hero-trio">
+            <div class="hero-book-item hero-book-left">
+              <img id="hero-left-cover" src="https://covers.openlibrary.org/b/isbn/9780143107637-L.jpg?default=false" alt="Jinoyat va jazo">
+            </div>
+            <div class="hero-book-item hero-book-center">
+              <img id="hero-center-cover" src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg?default=false" alt="Atom odatlar">
+            </div>
+            <div class="hero-book-item hero-book-right">
+              <img id="hero-right-cover" src="https://covers.openlibrary.org/b/isbn/9780062316097-L.jpg?default=false" alt="Sapiens">
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-lower-grid">
+          <div class="hero-left-col">
+            <h2 class="hero-tagline">Har bir sahifada <span>yangi olam</span></h2>
+            <p class="hero-sub">24 ta yangi, sifatli original nashr va jahon bestsellerlari bir makonda</p>
+            <div class="hero-cta-row">
+              <a href="#catalog" class="btn btn-gold">
+                <span>Katalogni ko'rish</span>
+                <i class="ri-arrow-right-line"></i>
+              </a>
+              <button id="mood-open-btn" class="btn btn-ghost" type="button">
+                <span>Kayfiyat bo'yicha topish</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-right-col">
+            <div class="spotlight-row">
+              <div class="spotlight-head">
+                <span class="spotlight-kicker">HAFTA TANLOVI</span>
+                <span id="spotlight-rating" class="spotlight-rating">4.9 ★</span>
+              </div>
+              <h3 id="spotlight-title" class="spotlight-title">Atom odatlar</h3>
+              <p id="spotlight-author" class="spotlight-author">Jeyms Klir</p>
+              <div class="spotlight-price-row">
+                <strong id="spotlight-price">119 000 so'm</strong>
+                <button id="spotlight-buy-btn" class="text-gold-btn" type="button" data-id="1">
+                  <span>Savatga qo'shish</span>
+                  <i class="ri-arrow-right-up-line"></i>
+                </button>
+              </div>
+              <div id="hero-genre-tabs" class="hero-genre-tabs">
+                <button class="genre-pill active" type="button" data-spot-id="1">Psixologiya</button>
+                <button class="genre-pill" type="button" data-spot-id="9">Klassika</button>
+                <button class="genre-pill" type="button" data-spot-id="5">Biznes</button>
+                <button class="genre-pill" type="button" data-spot-id="17">IT</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-trust-strip">
+          <span>ORIGINAL NASHRLAR</span>
+          <i class="ri-shining-2-fill star-sep"></i>
+          <span>24 TA SARA KOLLEKSIYA</span>
+          <i class="ri-shining-2-fill star-sep"></i>
+          <span>TEZKOR YETKAZISH</span>
+          <i class="ri-shining-2-fill star-sep"></i>
+          <span>SOVG'ABOP QADOQ</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="kinetic-ribbon">
+      <div id="kinetic-track" class="kinetic-track">
+        <span>FYODOR DOSTOYEVSKIY</span>
+        <i>✦</i>
+        <span>LEV TOLSTOY</span>
+        <i>✦</i>
+        <span>JORJ ORUELL</span>
+        <i>✦</i>
+        <span>JEYMS KLIR</span>
+        <i>✦</i>
+        <span>ROBERT KIYOSAKI</span>
+        <i>✦</i>
+        <span>MARK TVEN</span>
+        <i>✦</i>
+        <span>ARTUR KONAN DOYL</span>
+        <i>✦</i>
+        <span>YUVAL NOY XARARI</span>
+        <i>✦</i>
+        <span>PAULO KOELO</span>
+        <i>✦</i>
+        <span>ROBERT S. MARTIN</span>
+        <i>✦</i>
+        <span>FYODOR DOSTOYEVSKIY</span>
+        <i>✦</i>
+        <span>LEV TOLSTOY</span>
+      </div>
+    </div>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div>
+            <span class="section-eyebrow">01 — OCHIQ JAVON</span>
+            <h2 class="section-title">24 Ta Original Kitob</h2>
+          </div>
+          <p class="section-desc">Barcha nashrlar yangi bosma holatda, aniq proporsiyada va hech qanday ortiqcha karta ramkasisiz ochiq javonda taqdim etiladi.</p>
+        </div>
+
+        <div class="catalog-toolbar reveal-item">
+          <div class="search-box">
+            <i class="ri-search-2-line"></i>
+            <input id="search-input" type="text" placeholder="Kitob nomi yoki muallifni izlang...">
+            <button id="search-clear" class="search-clear hidden" type="button" aria-label="Tozalash">
+              <i class="ri-close-line"></i>
+            </button>
+          </div>
+
+          <div class="catalog-counter">
+            <span id="catalog-count-label">24 ta kitob</span>
+          </div>
+
+          <div class="sort-box">
+            <i class="ri-sort-desc"></i>
+            <select id="sort-select" aria-label="Saralash">
+              <option value="default">Standart tartib</option>
+              <option value="price-asc">Narx: Arzondan qimmatga</option>
+              <option value="price-desc">Narx: Qimmatdan arzonga</option>
+              <option value="rating">Eng yuqori reyting</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="category-filters" class="category-filters reveal-item">
+          <button class="filter-btn active" type="button" data-category="all">Barchasi (24)</button>
+          <button class="filter-btn" type="button" data-category="Psixologiya">Psixologiya</button>
+          <button class="filter-btn" type="button" data-category="Biznes">Biznes</button>
+          <button class="filter-btn" type="button" data-category="Badiiy">Badiiy</button>
+          <button class="filter-btn" type="button" data-category="Texnologiya">Texnologiya</button>
+          <button class="filter-btn" type="button" data-category="Falsafa">Falsafa</button>
+        </div>
+
+        <div id="books-shelf" class="books-shelf"></div>
+
+        <div id="empty-state" class="empty-state hidden">
+          <i class="ri-book-2-line empty-icon"></i>
+          <h3>Hech qanday kitob topilmadi</h3>
+          <p>Qidiruv so'zini o'zgartiring yoki barcha janrlarni tanlang.</p>
+          <button id="reset-filters-btn" class="btn btn-gold" type="button">Filtrlarni tozalash</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="authors" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div>
+            <span class="section-eyebrow">02 — ADABIYOT USTALARI</span>
+            <h2 class="section-title">Buyuk Mualliflar Galereyasi</h2>
+          </div>
+          <p class="section-desc">Tarixda chuqur iz qoldirgan haqiqiy adiblar — ularning asarlarini bir bosishda katalogda filtrlang.</p>
+        </div>
+
+        <div id="authors-gallery" class="authors-gallery"></div>
+      </div>
+    </section>
+
+    <section id="bundles" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div>
+            <span class="section-eyebrow">03 — MAXSUS TO'PLAMLAR</span>
+            <h2 class="section-title">Editorial Aksiyalar</h2>
+          </div>
+          <p class="section-desc">Bir nechta sara kitobni bitta kolleksiyada 25% gacha tejamkorlik bilan xarid qiling.</p>
+        </div>
+
+        <div id="bundles-rows" class="bundles-rows"></div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div>
+            <span class="section-eyebrow">04 — STANDARTIMIZ</span>
+            <h2 class="section-title">Nima Uchun Mutolaa</h2>
+          </div>
+          <p class="section-desc">Har bir buyurtma nashr sifatidan tortib eshigingizgacha bo'lgan jarayonda nazorat qilinadi.</p>
+        </div>
+
+        <div class="features-matrix reveal-item">
+          <div class="feature-cell">
+            <span class="cell-num">01</span>
+            <i class="ri-truck-line feature-icon-mark"></i>
+            <h3>Tezkor Yetkazish</h3>
+            <p>Toshkent bo'ylab 3 soat ichida, barcha viloyatlarga 24–48 soat ichida maxsus qadoqda yetkazamiz.</p>
+          </div>
+          <div class="feature-cell">
+            <span class="cell-num">02</span>
+            <i class="ri-shield-star-line feature-icon-mark"></i>
+            <h3>100% Original Nashr</h3>
+            <p>Faqat rasmiy nashriyotlardan olingan yangi bosma, yuqori sifatli qog'oz va mustahkam muqovalar.</p>
+          </div>
+          <div class="feature-cell">
+            <span class="cell-num">03</span>
+            <i class="ri-gift-2-line feature-icon-mark"></i>
+            <h3>Sovg'abop Qadoqlash</h3>
+            <p>Yaqinlaringiz uchun bepul kraft qog'oz, muhrlangan xatcho'p va shaxsiy tilak kartochkasi.</p>
+          </div>
+          <div class="feature-cell">
+            <span class="cell-num">04</span>
+            <i class="ri-customer-service-2-line feature-icon-mark"></i>
+            <h3>Shaxsiy Maslahatchi</h3>
+            <p>Kayfiyatingiz va qiziqishingizga qarab keyingi eng foydali kitobni tanlashda yordam beramiz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <div>
+            <span class="section-eyebrow">05 — KITOBXONLAR OVOZI</span>
+            <h2 class="section-title">O'quvchilar Fikrlari</h2>
+          </div>
+          <div class="slider-controls">
+            <button id="review-prev" class="icon-btn" type="button" aria-label="Oldingi fikr">
+              <i class="ri-arrow-left-s-line"></i>
+            </button>
+            <button id="review-next" class="icon-btn" type="button" aria-label="Keyingi fikr">
+              <i class="ri-arrow-right-s-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <div id="reviews-editorial" class="reviews-editorial reveal-item"></div>
+        <div id="review-thumbs" class="review-thumbs"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="newsletter-strip reveal-item">
+          <div class="newsletter-content">
+            <span class="section-eyebrow">06 — YOPIQ KLUB</span>
+            <h2>Yangi nashrlar va 10% chegirma kodini birinchi bo'lib oling</h2>
+            <p>Savatchada <strong>MUTOLAA10</strong> promo-kodidan foydalaning yoki haftalik tavsiyalarga obuna bo'ling.</p>
+          </div>
+          <form id="newsletter-form" class="newsletter-form">
+            <div class="input-group">
+              <i class="ri-mail-send-line"></i>
+              <input id="newsletter-email" type="email" placeholder="Elektron pochtangizni kiriting..." required>
+            </div>
+            <button class="btn btn-gold" type="submit">
+              <span>Obuna bo'lish</span>
+              <i class="ri-arrow-right-line"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#hero" class="brand">
+          <i class="ri-book-open-line brand-icon-mark"></i>
+          <span class="brand-text">MUTOLAA</span>
+        </a>
+        <p>Intellektual o'sish, nafis mutolaa va eng sara nashrlar makoni. Har bir kitob — kelajakka sarmoya.</p>
+        <div class="social-links">
+          <a href="#contact" aria-label="Telegram"><i class="ri-telegram-fill"></i></a>
+          <a href="#contact" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+          <a href="#contact" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bo'limlar</h4>
+        <a href="#hero">Asosiy sahifa</a>
+        <a href="#catalog">24 ta kitob katalogi</a>
+        <a href="#authors">Buyuk mualliflar</a>
+        <a href="#bundles">Editorial aksiyalar</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Janrlar</h4>
+        <a href="#catalog">Biznes va Moliya</a>
+        <a href="#catalog">Psixologiya</a>
+        <a href="#catalog">Jahon Badiiy Adabiyoti</a>
+        <a href="#catalog">IT va Texnologiya</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Bog'lanish</h4>
+        <p><i class="ri-map-pin-line"></i> Toshkent sh., Amir Temur shoh ko'chasi, 45</p>
+        <p><i class="ri-phone-line"></i> +998 (71) 200-45-90</p>
+        <p><i class="ri-time-line"></i> Har kuni: 09:00 – 22:00</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 MUTOLAA Book Store. Barcha huquqlar himoyalangan.</p>
+      <p>Obsidian &amp; Gold Editorial Edition</p>
+    </div>
+  </footer>
+
+  <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+
+  <aside id="cart-drawer" class="drawer">
+    <div class="drawer-header">
+      <h3><i class="ri-shopping-bag-3-line"></i> Savatcha</h3>
+      <button id="cart-close-btn" class="icon-btn" type="button" aria-label="Yopish">
+        <i class="ri-close-line"></i>
+      </button>
+    </div>
+
+    <div id="cart-items" class="drawer-body"></div>
+
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input id="promo-input" type="text" placeholder="Promo-kod (MUTOLAA10)">
+        <button id="promo-apply-btn" class="btn btn-ghost btn-sm" type="button">Qo'llash</button>
+      </div>
+      <div class="summary-line">
+        <span>Jami summa:</span>
+        <span id="cart-subtotal">0 so'm</span>
+      </div>
+      <div class="summary-line discount-line">
+        <span>Chegirma:</span>
+        <span id="cart-discount">0 so'm</span>
+      </div>
+      <div class="summary-line total-line">
+        <span>To'lov uchun:</span>
+        <strong id="cart-total">0 so'm</strong>
+      </div>
+      <button id="checkout-open-btn" class="btn btn-gold btn-full" type="button">
+        <span>Buyurtma berish</span>
+      </button>
+    </div>
+  </aside>
+
+  <aside id="wishlist-drawer" class="drawer">
+    <div class="drawer-header">
+      <h3><i class="ri-heart-3-line"></i> Sevimli kitoblar</h3>
+      <button id="wishlist-close-btn" class="icon-btn" type="button" aria-label="Yopish">
+        <i class="ri-close-line"></i>
+      </button>
+    </div>
+    <div id="wishlist-items" class="drawer-body"></div>
+  </aside>
+
+  <div id="mood-modal" class="modal hidden">
+    <div class="modal-panel mood-panel">
+      <button id="mood-modal-close" class="icon-btn modal-close" type="button" aria-label="Yopish">
+        <i class="ri-close-line"></i>
+      </button>
+      <span class="section-eyebrow">SHAXSIY TAVSIYA</span>
+      <h3 class="modal-title">Bugun qanday kayfiyatdasiz?</h3>
+      <div id="mood-options" class="mood-options">
+        <button class="filter-btn active" type="button" data-mood="Psixologiya">O'zimni rivojlantirish</button>
+        <button class="filter-btn" type="button" data-mood="Falsafa">Chuqur tafakkur</button>
+        <button class="filter-btn" type="button" data-mood="Badiiy">Sarguzasht va drama</button>
+        <button class="filter-btn" type="button" data-mood="Biznes">Moliya va maqsad</button>
+        <button class="filter-btn" type="button" data-mood="Texnologiya">Texnologiya va kod</button>
+      </div>
+      <div id="mood-result" class="mood-result"></div>
+    </div>
+  </div>
+
+  <div id="quick-modal" class="modal hidden">
+    <div class="modal-panel">
+      <button id="quick-modal-close" class="icon-btn modal-close" type="button" aria-label="Yopish">
+        <i class="ri-close-line"></i>
+      </button>
+      <div id="quick-modal-content" class="quick-modal-grid"></div>
+    </div>
+  </div>
+
+  <div id="checkout-modal" class="modal hidden">
+    <div class="modal-panel checkout-panel">
+      <button id="checkout-modal-close" class="icon-btn modal-close" type="button" aria-label="Yopish">
+        <i class="ri-close-line"></i>
+      </button>
+      <div id="checkout-form-wrap">
+        <span class="section-eyebrow">RASMIYLASHTIRISH</span>
+        <h3 class="modal-title">Buyurtmani tasdiqlash</h3>
+        <form id="checkout-form" class="checkout-form">
+          <div class="form-field">
+            <label for="order-name">Ism va familiyangiz</label>
+            <input id="order-name" type="text" placeholder="Masalan: Sardor Alimov" required>
+          </div>
+          <div class="form-field">
+            <label for="order-phone">Telefon raqamingiz</label>
+            <input id="order-phone" type="tel" placeholder="+998 90 123 45 67" required>
+          </div>
+          <div class="form-field">
+            <label for="order-address">Yetkazib berish manzili</label>
+            <input id="order-address" type="text" placeholder="Shahar, tuman, ko'cha va uy raqami" required>
+          </div>
+          <div class="checkout-total-row">
+            <span>To'lanadigan yakuniy summa:</span>
+            <strong id="checkout-final-amount">0 so'm</strong>
+          </div>
+          <button class="btn btn-gold btn-full" type="submit">Buyurtmani tasdiqlash</button>
+        </form>
+      </div>
+      <div id="checkout-success" class="checkout-success hidden">
+        <i class="ri-checkbox-circle-line success-icon"></i>
+        <h3>Buyurtmangiz qabul qilindi!</h3>
+        <p id="order-confirm-text">Operatorimiz tez orada siz bilan bog'lanadi.</p>
+        <button id="checkout-done-btn" class="btn btn-gold" type="button">Bosh sahifaga qaytish</button>
+      </div>
+    </div>
+  </div>
+
+  <button id="scroll-top-btn" class="scroll-top hidden" type="button" aria-label="Tepaga qaytish">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
